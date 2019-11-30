@@ -4,14 +4,16 @@ The Revature Interview Tracker is built to create a thorough process for intervi
 
 ## Onboarding
 
-Installation steps for Interview Service <br>
- git clone ​https://github.com/revaturelabs/Interview-Service.git 
+### Installation steps for Interview Service <br>
+Download the following repositories... <br>
+Interview Service: <br>
+`git clone ​https://github.com/revaturelabs/Interview-Service.git` <br>
+User Service: <br>
+`git clone ​https://github.com/revaturelabs/Interview-Tracker-Dev-Service.git` <br>
+Interview Service (Angular Side): <br>
+`git clone ​https://github.com/revaturelabs/Interview-Tracker-Angular.git` <br>
 
- Interview Service (Angular Side): git clone ​https://github.com/revaturelabs/Interview-Tracker-Angular.git 
-
- User Service: git clone ​https://github.com/revaturelabs/Interview-Tracker-Dev-Service.git 
-
-### Enviroment Variables
+### Set the following Enviroment Variables
 `JDBC_URL: jdbc:postgresql://postgresql-class.cks98gmxels6.us-west-1.rds.amazonaws.com:5432/interview_tracker_db`
          `?currentSchema=user_service`
 <br>
