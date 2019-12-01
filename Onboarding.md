@@ -22,18 +22,20 @@ Interview Service (Angular Side): <br>
 `username: admin` <br>
 `password: admin`
 
-2. The navigation bar is at the top of the screen with the following options:
-* View Profiles <br>
-Shows the list of prospects profiles already in the database. <br>
-* View Jobs <br>
-Shows all the jobs in the database that still have an open position. <br>
-* View Interviews <br>
-Lists all the interviews in the database. <br>
-
-3. Create. The first element on the navigation bar used to create new entries on the database.
+2. The navigation bar is at the top of the screen. The first element, Create, is used to create new entries on the database.
 * Job <br>
 Creates a new Job Offering
 * Profile <br>
 Creates a new Interviewee profile with a Name, Last name and Skills.
 * Interview <br>
 Creates a new Interview date to be linked with an already existing profile.
+
+3. The other options on the navigation bar are:
+* View Profiles <br>
+Shows the list of prospects profiles already in the database. <br>
+* View Jobs <br>
+Shows all the jobs in the database that still have an open position. <br>
+* View Interviews <br>
+Lists all the interviews in the database. <br>
+* Logout <br>
+Ends the session and brings the user back to the log in page.
