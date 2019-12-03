@@ -13,7 +13,7 @@ Front end was built on the Angular framework. We used HTML, SCSS, and Typescript
 ## Spring Framework
 
 The middle end of our application was done in Spring Boot. We used it to create the business logic of our microservices.  Spring pretty much handles the connection to both the front end side and our database. Our methods within Spring handled the requests and sent it off to our database to either add or retrieve information.
-## Postgres
+## PostgreSQL
 
 We used Postgres in order to manipulate our database. Using CRUD methods, we were able to create, store information, alter existing information and also delete if needed. We were able to manipulate of our data using scripts. Our database holds the data we store from interviews, jobs, and possible candidates.
 ## Postman
